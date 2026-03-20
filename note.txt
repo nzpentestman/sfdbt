@@ -1,0 +1,4 @@
+https://docs.snowflake.com/en/user-guide/tutorials/dbt-projects-on-snowflake-getting-started-tutorial
+
+https://github.com/Snowflake-Labs/getting-started-with-dbt-on-snowflake
+
